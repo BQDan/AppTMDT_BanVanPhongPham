@@ -21,6 +21,7 @@ import MainLayout from './components/layout/MainLayout.jsx';
 import { useAuth } from "./hooks/useAuth";
 import "./css/catalog-session.css";
 import Footer from "./components/layout/Footer";
+import ProductDetail from "./ProductDetail";
 function HomePage() {
     return (
         <>
@@ -66,7 +67,7 @@ function App() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/products" element={<AccountAwareProducts />} />
-
+            <Route path="/products/:id" element={<ProductDetail />} />
             <Route element={<MainLayout />}>
                 <Route path="/cart" element={<Cart />} />
 

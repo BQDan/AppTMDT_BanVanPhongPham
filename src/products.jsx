@@ -511,7 +511,14 @@ export default function App() {
                                             key={product.id}
                                             className="product-card"
                                         >
-                                            <div className="card-image-box">
+                                            <Link
+                                                to={`/products/${product.id}`}
+                                                className="card-image-box"
+                                                style={{
+                                                    display: "block",
+                                                    textDecoration: "none",
+                                                }}
+                                            >
                                                 <img
                                                     src={product.image}
                                                     alt={product.name}
@@ -522,11 +529,20 @@ export default function App() {
                                                         ? "Đã đạt số lượng tối đa"
                                                         : product.status}
                                                 </span>
-                                            </div>
+                                            </Link>
 
                                             <div className="product-details">
                                                 <h3 className="product-title">
-                                                    {product.name}
+                                                    <Link
+                                                        to={`/products/${product.id}`}
+                                                        style={{
+                                                            color: "inherit",
+                                                            textDecoration:
+                                                                "none",
+                                                        }}
+                                                    >
+                                                        {product.name}
+                                                    </Link>
                                                 </h3>
 
                                                 <p className="product-desc">
