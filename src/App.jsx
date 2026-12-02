@@ -22,6 +22,8 @@ import { useAuth } from "./hooks/useAuth";
 import "./css/catalog-session.css";
 import Footer from "./components/layout/Footer";
 import ProductDetail from "./ProductDetail";
+import BackToTop from "./components/common/BackToTop.jsx";
+
 function HomePage() {
     return (
         <>
@@ -62,6 +64,7 @@ function AccountAwareProducts() {
 
 function App() {
     return (
+        <>
         <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/login" element={<LoginPage />} />
