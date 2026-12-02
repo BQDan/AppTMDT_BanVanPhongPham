@@ -17,11 +17,11 @@ import Order from "./pages/Order.jsx";
 import OrderDone from "./pages/OrderDone.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { RequiredAuth } from "./routes/Custom.jsx";
-
 import MainLayout from './components/layout/MainLayout.jsx';
 import { useAuth } from "./hooks/useAuth";
 import "./css/catalog-session.css";
 import Footer from "./components/layout/Footer";
+import ProductDetail from "./ProductDetail";
 import BackToTop from "./components/common/BackToTop.jsx";
 
 function HomePage() {
@@ -70,7 +70,7 @@ function App() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/products" element={<AccountAwareProducts />} />
-
+            <Route path="/products/:id" element={<ProductDetail />} />
             <Route element={<MainLayout />}>
                 <Route path="/cart" element={<Cart />} />
 
@@ -83,8 +83,7 @@ function App() {
 
             <Route path="*" element={<NotFound />} />
         </Routes>
-            <BackToTop />
-        </>
+
     );
 }
 

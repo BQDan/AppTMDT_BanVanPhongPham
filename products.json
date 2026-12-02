@@ -5,6 +5,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "21.600 đ",
+    "stock": 53,
     "image": "/images/1.Giấy in Copy Paper A4 (túi 100 tờ) - 4951 - p1.jpg",
     "images": [
       "/images/1.Giấy in Copy Paper A4 (túi 100 tờ) - 4951 - p1.jpg",
@@ -20,6 +21,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "90.000 đ",
+    "stock": 21,
     "image": "/images/2. ThienLong 7080gsm IK Copy 500 tờ p1.jpg",
     "images": [
       "/images/2. ThienLong 7080gsm IK Copy 500 tờ p1.jpg",
@@ -35,6 +37,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "160.000 đ",
+    "stock": 63,
     "image": "/images/3.Giấy in A3 Hồng Hà Delus 75gsm - 4954 p2.jpg",
     "images": [
       "/images/3.Giấy in A3 Hồng Hà Delus 75gsm - 4954 p1.jpg",
@@ -50,6 +53,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "99.000 đ",
+    "stock": 43,
     "image": "/images/4.Giấy in Copy Paper 80gms 4950 p1.jpg",
     "images": [
       "/images/4.Giấy in Copy Paper 80gms 4950 p1.jpg",
@@ -65,6 +69,7 @@
     "category": "paper",
     "sub-category": "paper-envelope",
     "price": "10.000 đ",
+    "stock": 58,
     "image": "/images/5.Phong bì thư Hồng Hà (túi 25 chiếc) - 4917 p1.jpg",
     "images": [
       "/images/5.Phong bì thư Hồng Hà (túi 25 chiếc) - 4917 p1.jpg",
@@ -80,6 +85,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "120.000 đ",
+    "stock": 65,
     "image": "/images/6.Giấy A3 IK plus 70gsm p1.jpg",
     "images": [
       "/images/6.Giấy A3 IK plus 70gsm p1.jpg",
@@ -95,6 +101,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "100.000 đ",
+    "stock": 23,
     "image": "/images/7.Giấy Idea A4 70 Gsm p1.jpg",
     "images": [
       "/images/7.Giấy Idea A4 70 Gsm p1.jpg",
@@ -110,6 +117,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "62.000 đ",
+    "stock": 12,
     "image": "/images/8.Giấy A4 Quality 70gsm Thái Lan p1.jpg",
     "images": [
       "/images/8.Giấy A4 Quality 70gsm Thái Lan p1.jpg",
@@ -125,6 +133,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "66.000 đ",
+    "stock": 75,
     "image": "/images/9.GIẤY A4 IK NATURAL 70GSM THÁI LAN p1.jpg",
     "images": [
       "/images/9.GIẤY A4 IK NATURAL 70GSM THÁI LAN p1.jpg",
@@ -140,6 +149,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "174.000 đ",
+    "stock": 65,
     "image": "/images/10.GIẤY A3 PAPER ONE 80GSM INDONESIA p1.jpg",
     "images": [
       "/images/10.GIẤY A3 PAPER ONE 80GSM INDONESIA p1.jpg",
@@ -155,6 +165,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "146.000 đ",
+    "stock": 76,
     "image": "/images/11.GIẤY A3 PAPER ONE 70GSM INDONESIA p1.jpg",
     "images": [
       "/images/11.GIẤY A3 PAPER ONE 70GSM INDONESIA p1.jpg",
@@ -170,6 +181,7 @@
     "category": "paper",
     "sub-category": "paper-normal",
     "price": "38.500 đ",
+    "stock": 43,
     "image": "/images/12.GIẤY A5 DOUBLE A 70GSM THÁI LAN p1.jpg",
     "images": [
       "/images/12.GIẤY A5 DOUBLE A 70GSM THÁI LAN p1.jpg",
@@ -185,6 +197,7 @@
     "category": "notebook",
     "sub-category": "notebook-spiral",
     "price": "15.000 đ",
+    "stock": 46,
     "image": "/images/13.Sổ lò xo Lax A4 p1.jpg",
     "images": [
       "/images/13.Sổ lò xo Lax A4 p1.jpg",
@@ -200,6 +213,7 @@
     "category": "notebook",
     "sub-category": "notebook-exercise",
     "price": "10.000 đ",
+    "stock": 93,
     "image": "/images/14.Tập Vibook SV 200 trang p1.jpg",
     "images": [
       "/images/14.Tập Vibook SV 200 trang p1.jpg",
@@ -215,6 +229,7 @@
     "category": "notebook",
     "sub-category": "notebook-exercise",
     "price": "10.000 đ",
+    "stock": 63,
     "image": "/images/15.Tập Vibook 200 trang p1.jpg",
     "images": [
       "/images/15.Tập Vibook 200 trang p1.jpg",
@@ -230,6 +245,7 @@
     "category": "notebook",
     "sub-category": "notebook-exercise",
     "price": "12.000 đ",
+    "stock": 32,
     "image": "/images/16.Tập Vibook SV kẻ ngang 100 trang p1.jpg",
     "images": [
       "/images/16.Tập Vibook SV kẻ ngang 100 trang p1.jpg",
@@ -245,6 +261,7 @@
     "category": "notebook",
     "sub-category": "notebook-exercise",
     "price": "11.000 đ",
+    "stock": 42,
     "image": "/images/17.Tập Thuận Tiến 100 trang p1.jpg",
     "images": [
       "/images/17.Tập Thuận Tiến 100 trang p1.jpg",
@@ -260,6 +277,7 @@
     "category": "notebook",
     "sub-category": "notebook-exercise",
     "price": "11.000 đ",
+    "stock": 54,
     "image": "/images/18.Tập Hiệp Phong 200 trang p1.jpg",
     "images": [
       "/images/18.Tập Hiệp Phong 200 trang p1.jpg",
@@ -275,6 +293,7 @@
     "category": "notebook",
     "sub-category": "notebook-spiral",
     "price": "16.000 đ",
+    "stock": 35,
     "image": "/images/19.Sổ lò xo Pgrand A6 p1.jpg",
     "images": [
       "/images/19.Sổ lò xo Pgrand A6 p1.jpg",
@@ -290,6 +309,7 @@
     "category": "notebook",
     "sub-category": "notebook-leather",
     "price": "16.000 đ",
+    "stock": 23,
     "image": "/images/20.Sổ da CK3 (10×15 cm) p1.jpg",
     "images": [
       "/images/20.Sổ da CK3 (10×15 cm) p1.jpg",
@@ -305,6 +325,7 @@
     "category": "notebook",
     "sub-category": "notebook-leather",
     "price": "20.000 đ",
+    "stock": 65,
     "image": "/images/21.Sổ da công tác B4 p1.jpg",
     "images": [
       "/images/21.Sổ da công tác B4 p1.jpg",
@@ -320,6 +341,7 @@
     "category": "notebook",
     "sub-category": "notebook-leather",
     "price": "20.000 đ",
+    "stock": 85,
     "image": "/images/22.Sổ bìa da Vivaone CK9D p1.jpg",
     "images": [
       "/images/22.Sổ bìa da Vivaone CK9D p1.jpg",
@@ -335,6 +357,7 @@
     "category": "pen",
     "sub-category": "pen-ink",
     "price": "40.000 đ",
+    "stock": 65,
     "image": "/images/23.Ống mực Waterman xanh p1.jpg",
     "images": [
       "/images/23.Ống mực Waterman xanh p1.jpg",
@@ -350,6 +373,7 @@
     "category": "pen",
     "sub-category": "pen-ballpoint",
     "price": "10.000 đ",
+    "stock": 54,
     "image": "/images/24.Bút bi 4 màu p1.jpg",
     "images": [
       "/images/24.Bút bi 4 màu p1.jpg",
@@ -365,6 +389,7 @@
     "category": "pen",
     "sub-category": "pen-ballpoint",
     "price": "20.000 đ",
+    "stock": 14,
     "image": "/images/25.Bút bi Ấn Độ đỏ p1.jpg",
     "images": [
       "/images/25.Bút bi Ấn Độ đỏ p1.jpg"
@@ -378,6 +403,7 @@
     "category": "pen",
     "sub-category": "pen-ballpoint",
     "price": "10.000 đ",
+    "stock": 53,
     "image": "/images/26.Bút bi Ấn Độ xanh p1.jpg",
     "images": [
       "/images/26.Bút bi Ấn Độ xanh p1.jpg",
@@ -393,6 +419,7 @@
     "category": "pen",
     "sub-category": "pen-ballpoint",
     "price": "12.000 đ",
+    "stock": 75,
     "image": "/images/27.Bút bi cắm bàn TL p1.jpg",
     "images": [
       "/images/27.Bút bi cắm bàn TL p1.jpg",
@@ -408,6 +435,7 @@
     "category": "pen",
     "sub-category": "pen-ballpoint",
     "price": "12.000 đ",
+    "stock": 54,
     "image": "/images/28.Bút bi nến sọc p1.jpg",
     "images": [
       "/images/28.Bút bi nến sọc p1.jpg",
@@ -423,6 +451,7 @@
     "category": "pen",
     "sub-category": "pen-color",
     "price": "34.000 đ",
+    "stock": 76,
     "image": "/images/29.Bút chì 12 màu Deli EC00307 (124192) p1.jpg",
     "images": [
       "/images/29.Bút chì 12 màu Deli EC00307 (124192) p1.jpg",
@@ -438,6 +467,7 @@
     "category": "pen",
     "sub-category": "pen-color",
     "price": "62.000 đ",
+    "stock": 78,
     "image": "/images/30.BÚT CHÌ 12 MÀU EC00205 p1.jpg",
     "images": [
       "/images/30.BÚT CHÌ 12 MÀU EC00205 p1.jpg",
@@ -453,6 +483,7 @@
     "category": "pen",
     "sub-category": "pen-color",
     "price": "130.000 đ",
+    "stock": 34,
     "image": "/images/31.Bút Chì 24 Màu Deli EC00225 p1.jpg",
     "images": [
       "/images/31.Bút Chì 24 Màu Deli EC00225 p1.jpg",
@@ -468,6 +499,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "10.000 đ",
+    "stock": 65,
     "image": "/images/32.Bút chì Adel p1.jpg",
     "images": [
       "/images/32.Bút chì Adel p1.jpg",
@@ -483,6 +515,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "12.000 đ",
+    "stock": 32,
     "image": "/images/33.Bút chì bấm Koh I Noor 2 ly 5900 p1.jpg",
     "images": [
       "/images/33.Bút chì bấm Koh I Noor 2 ly 5900 p1.jpg",
@@ -498,6 +531,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "12.000 đ",
+    "stock": 54,
     "image": "/images/34.Bút chì bấm No.One p1.jpg",
     "images": [
       "/images/34.Bút chì bấm No.One p1.jpg"
@@ -511,6 +545,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "15.000 đ",
+    "stock": 76,
     "image": "/images/35.Bút chì bấm Pentel 500 p1.jpg",
     "images": [
       "/images/35.Bút chì bấm Pentel 500 p1.jpg",
@@ -526,6 +561,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "12.000 đ",
+    "stock": 87,
     "image": "/images/36.Bút chì bấm Pentel A255 05mm p1.jpg",
     "images": [
       "/images/36.Bút chì bấm Pentel A255 05mm p1.jpg",
@@ -541,6 +577,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "7.000 đ",
+    "stock": 101,
     "image": "/images/37.Bút chì go gstar 009 p1.jpg",
     "images": [
       "/images/37.Bút chì go gstar 009 p1.jpg",
@@ -556,6 +593,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "7.000 đ",
+    "stock": 53,
     "image": "/images/38.Bút chì Koh I Noor 1500 2B p1.jpg",
     "images": [
       "/images/38.Bút chì Koh I Noor 1500 2B p1.jpg",
@@ -571,6 +609,7 @@
     "category": "pen",
     "sub-category": "pen-color",
     "price": "10.000 đ",
+    "stock": 92,
     "image": "/images/39.Bút chì Marco 12 màu p1.jpg",
     "images": [
       "/images/39.Bút chì Marco 12 màu p1.jpg",
@@ -586,6 +625,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "10.000 đ",
+    "stock": 21,
     "image": "/images/40.Bút chì thợ mộc The Home Depot p1.jpg",
     "images": [
       "/images/40.Bút chì thợ mộc The Home Depot p1.jpg"
@@ -599,6 +639,7 @@
     "category": "pen",
     "sub-category": "pen-pencil",
     "price": "11.000 đ",
+    "stock": 24,
     "image": "/images/41.Bút chì Nataraj p1.jpg",
     "images": [
       "/images/41.Bút chì Nataraj p1.jpg",
@@ -612,6 +653,7 @@
     "id": "PEN-042",
     "name": "Bút chì sáp 12 màu ThienLong",
     "category": "pen",
+    "stock": 6,
     "sub-category": "pen-color",
     "price": "20.000 đ",
     "image": "/images/42.Bút chì sáp 12 màu ThienLong p1.jpg",
@@ -629,6 +671,7 @@
     "category": "pen",
     "sub-category": "pen-highlight",
     "price": "30.000 đ",
+    "stock": 10,
     "image": "/images/43.Bút dạ quang TL HL03 5 màu p1.jpg",
     "images": [
       "/images/43.Bút dạ quang TL HL03 5 màu p1.jpg",
@@ -644,6 +687,7 @@
     "category": "pen",
     "sub-category": "pen-highlight",
     "price": "35.000 đ",
+    "stock": 24,
     "image": "/images/44.Bút dạ quang Toyo cam p1.jpg",
     "images": [
       "/images/44.Bút dạ quang Toyo cam p1.jpg",
@@ -659,6 +703,7 @@
     "category": "pen",
     "sub-category": "pen-marker",
     "price": "45.000 đ",
+    "stock": 43,
     "image": "/images/45.Bút lông bảng Pentel Maxiflo đỏ p1.jpg",
     "images": [
       "/images/45.Bút lông bảng Pentel Maxiflo đỏ p1.jpg",
@@ -674,6 +719,7 @@
     "category": "pen",
     "sub-category": "pen-marker",
     "price": "40.000 đ",
+    "stock": 54,
     "image": "/images/46.Bút lông bảng TL p1.jpg",
     "images": [
       "/images/46.Bút lông bảng TL p1.jpg",
@@ -689,6 +735,7 @@
     "category": "pen",
     "sub-category": "pen-marker",
     "price": "42.000 đ",
+    "stock": 76,
     "image": "/images/47.Bút lông dầu TL PM04 p1.jpg",
     "images": [
       "/images/47.Bút lông dầu TL PM04 p1.jpg",
@@ -704,6 +751,7 @@
     "category": "pen",
     "sub-category": "pen-marker",
     "price": "42.000 đ",
+    "stock": 93,
     "image": "/images/48.Bút lông dầu TL PM07 p1.jpg",
     "images": [
       "/images/48.Bút lông dầu TL PM07 p1.jpg",
@@ -719,6 +767,7 @@
     "category": "pen",
     "sub-category": "pen-marker",
     "price": "42.000 đ",
+    "stock": 23,
     "image": "/images/49.Bút lông dầu TL PM09 p1.jpg",
     "images": [
       "/images/49.Bút lông dầu TL PM09 p1.jpg",
@@ -734,6 +783,7 @@
     "category": "pen",
     "sub-category": "pen-professional",
     "price": "42.000 đ",
+    "stock": 113,
     "image": "/images/50.Bút chỉ bảng laser p1.jpg",
     "images": [
       "/images/50.Bút chỉ bảng laser p1.jpg"
@@ -747,6 +797,7 @@
     "category": "pen",
     "sub-category": "pen-color",
     "price": "38.000 đ",
+    "stock": 53,
     "image": "/images/51.Bút lông màu Simbalion 3012 p1.jpg",
     "images": [
       "/images/51.Bút lông màu Simbalion 3012 p1.jpg"
@@ -760,6 +811,7 @@
     "category": "pen",
     "sub-category": "pen-professional",
     "price": "45.000 đ",
+    "stock": 75,
     "image": "/images/52.Bút máy ThienLong p1.jpg",
     "images": [
       "/images/52.Bút máy ThienLong p1.jpg"
@@ -773,6 +825,7 @@
     "category": "pen",
     "sub-category": "pen-erase",
     "price": "42.000 đ",
+    "stock": 60,
     "image": "/images/53.Bút xóa kéo Plus p1.jpg",
     "images": [
       "/images/53.Bút xóa kéo Plus p1.jpg"
@@ -786,6 +839,7 @@
     "category": "pen",
     "sub-category": "pen-erase",
     "price": "35.000 đ",
+    "stock": 84,
     "image": "/images/54.Bút xóa kéo Plus Whiper mini p1.jpg",
     "images": [
       "/images/54.Bút xóa kéo Plus Whiper mini p1.jpg",
@@ -801,6 +855,7 @@
     "category": "pen",
     "sub-category": "pen-erase",
     "price": "36.000 đ",
+    "stock": 75,
     "image": "/images/55.Bút xóa TL CP01 p1.jpg",
     "images": [
       "/images/55.Bút xóa TL CP01 p1.jpg",
@@ -816,6 +871,7 @@
     "category": "pen",
     "sub-category": "pen-erase",
     "price": "25.000 đ",
+    "stock": 98,
     "image": "/images/57.Lau bảng Xukiva 173 p1.jpg",
     "images": [
       "/images/57.Lau bảng Xukiva 173 p1.jpg",
@@ -831,6 +887,7 @@
     "category": "pen",
     "sub-category": "pen-erase",
     "price": "25.000 đ",
+    "stock": 54,
     "image": "/images/58.Mút xốp lau bảng p1.jpg",
     "images": [
       "/images/58.Mút xốp lau bảng p1.jpg"
@@ -844,6 +901,7 @@
     "category": "paper",
     "sub-category": "paper-cover",
     "price": "15.000 đ",
+    "stock": 76,
     "image": "/images/59.Giấy bìa bóng đỏ A3 p1.jpg",
     "images": [
       "/images/59.Giấy bìa bóng đỏ A3 p1.jpg",
@@ -859,6 +917,7 @@
     "category": "file",
     "sub-category": "file-box",
     "price": "62.000 đ",
+    "stock": 100,
     "image": "/images/60.BÌA HỘP DELI 10CM W38117 p1.jpg",
     "images": [
       "/images/60.BÌA HỘP DELI 10CM W38117 p1.jpg",
@@ -874,6 +933,7 @@
     "category": "file",
     "sub-category": "file-box",
     "price": "51.000 đ",
+    "stock": 124,
     "image": "/images/61.BÌA HỘP DELI 7CM W31116 p1.jpg",
     "images": [
       "/images/61.BÌA HỘP DELI 7CM W31116 p1.jpg",
@@ -889,6 +949,7 @@
     "category": "file",
     "sub-category": "file-box",
     "price": "88.000 đ",
+    "stock": 54,
     "image": "/images/62.Bìa hộp vuông 15cm nhựa Deli W38118 p1.jpg",
     "images": [
       "/images/62.Bìa hộp vuông 15cm nhựa Deli W38118 p1.jpg",
@@ -904,6 +965,7 @@
     "category": "file",
     "sub-category": "file-box",
     "price": "88.000 đ",
+    "stock": 12,
     "image": "/images/62.Bìa hộp vuông 15cm nhựa Deli W38118 p1.jpg",
     "images": [
       "/images/62.Bìa hộp vuông 15cm nhựa Deli W38118 p1.jpg",
@@ -919,6 +981,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "151.000 đ",
+    "stock": 64,
     "image": "/images/63.Giá đựng tài liệu 3 tầng màu xám Deli EZ613-VN p1.jpg",
     "images": [
       "/images/63.Giá đựng tài liệu 3 tầng màu xám Deli EZ613-VN p1.jpg",
@@ -934,6 +997,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "97.000 đ",
+    "stock": 53,
     "image": "/images/64.Giá đựng tài liệu 4 ngăn bằng nhựa Deli E9846 p1.jpg",
     "images": [
       "/images/64.Giá đựng tài liệu 4 ngăn bằng nhựa Deli E9846 p1.jpg",
@@ -949,6 +1013,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "78.000 đ",
+    "stock": 84,
     "image": "/images/65.Giá tài liệu nhựa cứng 3 ngăn đứng – Xanh -Deli W9845-XD p1.jpg",
     "images": [
       "/images/65.Giá tài liệu nhựa cứng 3 ngăn đứng – Xanh -Deli W9845-XD p1.jpg",
@@ -964,6 +1029,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "130.000 đ",
+    "stock": 92,
     "image": "/images/66.KỆ RÁP 4 NGĂN DELI E9849 – CÓ CẮM BÚT ( Đen  Xám  Xanh) p1.jpg",
     "images": [
       "/images/66.KỆ RÁP 4 NGĂN DELI E9849 – CÓ CẮM BÚT ( Đen  Xám  Xanh) p1.jpg",
@@ -979,6 +1045,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "124.000 đ",
+    "stock": 33,
     "image": "/images/67.Khay Tài Liệu 5 Ngăn Đứng Deli – 9838 p1.jpg",
     "images": [
       "/images/67.Khay Tài Liệu 5 Ngăn Đứng Deli – 9838 p1.jpg",
@@ -994,6 +1061,7 @@
     "category": "file",
     "sub-category": "file-tray",
     "price": "124.000 đ",
+    "stock": 31,
     "image": "/images/68.Khay 3 tầng sắt đen Deli E9181 p1.jpg",
     "images": [
       "/images/68.Khay 3 tầng sắt đen Deli E9181 p1.jpg",
@@ -1009,6 +1077,7 @@
     "category": "file",
     "sub-category": "file-clamp",
     "price": "16.000 đ",
+    "stock": 54,
     "image": "/images/69.Kẹp bướm, kẹp giấy đen Hồng Hà 32mm (hộp 12 chiếc) - 6635 p1.jpg",
     "images": [
       "/images/69.Kẹp bướm, kẹp giấy đen Hồng Hà 32mm (hộp 12 chiếc) - 6635 p1.jpg",
@@ -1024,6 +1093,7 @@
     "category": "file",
     "sub-category": "file-clamp",
     "price": "34.000 đ",
+    "stock": 153,
     "image": "/images/70.Kẹp bướm, kẹp giấy màu Hồng Hà 19mm (hộp 40 chiếc) - 6639 p1.jpg",
     "images": [
       "/images/70.Kẹp bướm, kẹp giấy màu Hồng Hà 19mm (hộp 40 chiếc) - 6639 p1.jpg",
@@ -1039,6 +1109,7 @@
     "category": "device",
     "sub-category": "device-cd",
     "price": "54.000 đ",
+    "stock": 57,
     "image": "/images/71.CD-R Kachi 10 p1.jpg",
     "images": [
       "/images/71.CD-R Kachi 10 p1.jpg",
@@ -1053,6 +1124,7 @@
     "category": "device",
     "sub-category": "device-cd",
     "price": "58.000 đ",
+    "stock": 70,
     "image": "/images/72.CD-R Kachi 50 p1.jpg",
     "images": [
       "/images/72.CD-R Kachi 50 p1.jpg",
@@ -1068,6 +1140,7 @@
     "category": "device",
     "sub-category": "device-cd",
     "price": "60.000 đ",
+    "stock": 124,
     "image": "/images/73.CD-R Maxell (hộp rời) p1.jpg",
     "images": [
       "/images/73.CD-R Maxell (hộp rời) p1.jpg",
@@ -1083,6 +1156,7 @@
     "category": "device",
     "sub-category": "device-usb",
     "price": "80.000 đ",
+    "stock": 56,
     "image": "/images/74.USB Kioxia 16GB p1.jpg",
     "images": [
       "/images/74.USB Kioxia 16GB p1.jpg",
@@ -1098,6 +1172,7 @@
     "category": "device",
     "sub-category": "device-usb",
     "price": "90.000 đ",
+    "stock": 75,
     "image": "/images/75.USB Kioxia 32GB p1.jpg",
     "images": [
       "/images/75.USB Kioxia 32GB p1.jpg",
@@ -1113,6 +1188,7 @@
     "category": "device",
     "sub-category": "device-usb",
     "price": "110.000 đ",
+    "stock": 86,
     "image": "/images/76.USB Kioxia 64GB p1.jpg",
     "images": [
       "/images/76.USB Kioxia 64GB p1.jpg",
@@ -1128,6 +1204,7 @@
     "category": "device",
     "sub-category": "device-usb",
     "price": "60.000 đ",
+    "stock": 153,
     "image": "/images/77.USB Kioxia 8GB p1.jpg",
     "images": [
       "/images/77.USB Kioxia 8GB p1.jpg",
@@ -1143,6 +1220,7 @@
     "category": "device",
     "sub-category": "device-cd",
     "price": "45.000 đ",
+    "stock": 45,
     "image": "/images/78.CD-R Maxell 10 p2.jpg",
     "images": [
       "/images/78.CD-R Maxell 10 p2.jpg",
@@ -1157,6 +1235,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "20.000 đ",
+    "stock": 86,
     "image": "/images/79.Pin Camelion A23 p1.jpg",
     "images": [
       "/images/79.Pin Camelion A23 p1.jpg",
@@ -1172,6 +1251,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "25.000 đ",
+    "stock": 96,
     "image": "/images/80.Pin Camelion A27 p1.jpg",
     "images": [
       "/images/80.Pin Camelion A27 p1.jpg",
@@ -1187,6 +1267,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "26.000 đ",
+    "stock": 52,
     "image": "/images/81.Pin Duracell AA p1.jpg",
     "images": [
       "/images/81.Pin Duracell AA p1.jpg",
@@ -1202,6 +1283,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "28.000 đ",
+    "stock": 12,
     "image": "/images/82.Pin Duracell AAA p1.jpg",
     "images": [
       "/images/82.Pin Duracell AAA p1.jpg",
@@ -1217,6 +1299,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "27.000 đ",
+    "stock": 73,
     "image": "/images/83.Pin Energizer AA – A2 p1.jpg",
     "images": [
       "/images/83.Pin Energizer AA – A2 p1.jpg",
@@ -1232,6 +1315,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "30.000 đ",
+    "stock": 54,
     "image": "/images/84.Pin Energizer AAA – A2 p1.jpg",
     "images": [
       "/images/84.Pin Energizer AAA – A2 p1.jpg",
@@ -1246,6 +1330,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "28.000 đ",
+    "stock": 87,
     "image": "/images/85.Pin sạc Energizer AA p1.jpg",
     "images": [
       "/images/85.Pin sạc Energizer AA p1.jpg",
@@ -1261,6 +1346,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "24.000 đ",
+    "stock": 73,
     "image": "/images/86.Pin Maxcell CR2025 p1.jpg",
     "images": [
       "/images/86.Pin Maxcell CR2025 p1.jpg",
@@ -1276,6 +1362,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "25.000 đ",
+    "stock": 74,
     "image": "/images/87.Pin Maxell AA p1.jpg",
     "images": [
       "/images/87.Pin Maxell AA p1.jpg",
@@ -1291,6 +1378,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "28.000 đ",
+    "stock": 63,
     "image": "/images/88.Pin nút AG10 (LR1130) p1.jpg",
     "images": [
       "/images/88.Pin nút AG10 (LR1130) p1.jpg",
@@ -1306,6 +1394,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "28.000 đ",
+    "stock": 64,
     "image": "/images/89.Pin nút AG13 (LR44) p1.jpg",
     "images": [
       "/images/89.Pin nút AG13 (LR44) p1.jpg",
@@ -1321,6 +1410,7 @@
     "category": "device",
     "sub-category": "device-pin",
     "price": "35.000 đ",
+    "stock": 75,
     "image": "/images/90.Pin Panasonic trung D p1.jpg",
     "images": [
       "/images/90.Pin Panasonic trung D p1.jpg"
@@ -1334,6 +1424,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "100.000 đ",
+    "stock": 62,
     "image": "/images/91.Casio 570-ES p1.jpg",
     "images": [
       "/images/91.Casio 570-ES p1.jpg",
@@ -1349,6 +1440,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "120.000 đ",
+    "stock": 75,
     "image": "/images/92.Casio AX-12B p1.jpg",
     "images": [
       "/images/92.Casio AX-12B p1.jpg",
@@ -1364,6 +1456,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "120.000 đ",
+    "stock": 124,
     "image": "/images/93.Casio FX-570VN Plus p1.jpg",
     "images": [
       "/images/93.Casio FX-570VN Plus p1.jpg",
@@ -1379,6 +1472,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "130.000 đ",
+    "stock": 104,
     "image": "/images/94.Casio GX-120B p1.jpg",
     "images": [
       "/images/94.Casio GX-120B p1.jpg",
@@ -1394,6 +1488,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "140.000 đ",
+    "stock": 120,
     "image": "/images/95.Vinacal 570-ESPlus p1.jpg",
     "images": [
       "/images/95.Vinacal 570-ESPlus p1.jpg",
@@ -1409,6 +1504,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "440.000 đ",
+    "stock": 121,
     "image": "/images/96.Điện thoại Katel 504 p1.jpg",
     "images": [
       "/images/96.Điện thoại Katel 504 p1.jpg",
@@ -1424,6 +1520,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "400.000 đ",
+    "stock": 75,
     "image": "/images/97.Điện thoại Panasonic KX-T500MX p1.jpg",
     "images": [
       "/images/97.Điện thoại Panasonic KX-T500MX p1.jpg",
@@ -1439,6 +1536,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "350.000 đ",
+    "stock": 53,
     "image": "/images/98.Bàn phím Genius KB110X p1.jpg",
     "images": [
       "/images/98.Bàn phím Genius KB110X p1.jpg",
@@ -1454,6 +1552,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "250.000 đ",
+    "stock": 43,
     "image": "/images/99.Chuột Genius DX-120 p1.jpg",
     "images": [
       "/images/99.Chuột Genius DX-120 p1.jpg",
@@ -1469,6 +1568,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "300.000 đ",
+    "stock": 110,
     "image": "/images/101.Máy đếm số p1.jpg",
     "images": [
       "/images/101.Máy đếm số p1.jpg",
@@ -1484,6 +1584,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "6.650.000 đ",
+    "stock": 114,
     "image": "/images/102.Máy đóng lò xo Tata p1.jpg",
     "images": [
       "/images/102.Máy đóng lò xo Tata p1.jpg",
@@ -1498,6 +1599,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "1.780.000 đ",
+    "stock": 52,
     "image": "/images/103.Máy ép plastic p1.jpg",
     "images": [
       "/images/103.Máy ép plastic p1.jpg",
@@ -1512,6 +1614,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "160.000 đ",
+    "stock": 1002,
     "image": "/images/104.Máy bấm chữ nổi Kola p1.jpg",
     "images": [
       "/images/104.Máy bấm chữ nổi Kola p1.jpg",
@@ -1527,6 +1630,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "255.000 đ",
+    "stock": 251,
     "image": "/images/105.Máy bấm giá Hand MX-5500 p1.jpg",
     "images": [
       "/images/105.Máy bấm giá Hand MX-5500 p1.jpg",
@@ -1542,6 +1646,7 @@
     "category": "device",
     "sub-category": "device-office",
     "price": "80.000 đ",
+    "stock": 421,
     "image": "/images/106.Tấm lót chuột p1.jpg",
     "images": [
       "/images/106.Tấm lót chuột p1.jpg"
@@ -1555,6 +1660,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "120.000 đ",
+    "stock": 42,
     "image": "/images/108.Ổ cắm Lioa 3D32N p1.jpg",
     "images": [
       "/images/108.Ổ cắm Lioa 3D32N p1.jpg",
@@ -1570,6 +1676,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "150.000 đ",
+    "stock": 120,
     "image": "/images/109.Ổ cắm Lioa 4DOF52N p1.jpg",
     "images": [
       "/images/109.Ổ cắm Lioa 4DOF52N p1.jpg",
@@ -1585,6 +1692,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "135.000 đ",
+    "stock": 124,
     "image": "/images/110.Ổ cắm Lioa 4S3 p1.jpg",
     "images": [
       "/images/110.Ổ cắm Lioa 4S3 p1.jpg",
@@ -1599,6 +1707,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "170.000 đ",
+    "stock": 122,
     "image": "/images/111.Ổ cắm Lioa 4SOF3 p1.jpg",
     "images": [
       "/images/111.Ổ cắm Lioa 4SOF3 p1.jpg",
@@ -1614,6 +1723,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "200.000 đ",
+    "stock": 192,
     "image": "/images/112.Ổ cắm Lioa 6S3 p1.jpg",
     "images": [
       "/images/112.Ổ cắm Lioa 6S3 p1.jpg",
@@ -1629,6 +1739,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "190.000 đ",
+    "stock": 53,
     "image": "/images/113.Ổ cắm Lioa DB52-10A p1.jpg",
     "images": [
       "/images/113.Ổ cắm Lioa DB52-10A p1.jpg",
@@ -1644,6 +1755,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "280.000 đ",
+    "stock": 56,
     "image": "/images/114.Đèn led Kentom KT2700TL p1.jpg",
     "images": [
       "/images/114.Đèn led Kentom KT2700TL p1.jpg",
@@ -1659,6 +1771,7 @@
     "category": "device",
     "sub-category": "device-others",
     "price": "320.000 đ",
+    "stock": 124,
     "image": "/images/115.Đèn led Kentom KT504 p1.jpg",
     "images": [
       "/images/115.Đèn led Kentom KT504 p1.jpg",
@@ -1674,6 +1787,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "220.000 đ",
+    "stock": 54,
     "image": "/images/116,Bảng nhung 0.6 x 0.8 p1.jpg",
     "images": [
       "/images/116,Bảng nhung 0.6 x 0.8 p1.jpg"
@@ -1687,6 +1801,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "190.000 đ",
+    "stock": 53,
     "image": "/images/117.Bảng nhung 0.4 x 0.6 p1.jpg",
     "images": [
       "/images/117.Bảng nhung 0.4 x 0.6 p1.jpg"
@@ -1700,6 +1815,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "250.000 đ",
+    "stock": 123,
     "image": "/images/118.Bảng từ 0.4 x 0.6 p1.jpg",
     "images": [
       "/images/118.Bảng từ 0.4 x 0.6 p1.jpg",
@@ -1715,6 +1831,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "280.000 đ",
+    "stock": 64,
     "image": "/images/119.Bảng từ 0.6 x 0.8 p1.jpg",
     "images": [
       "/images/119.Bảng từ 0.6 x 0.8 p1.jpg"
@@ -1728,6 +1845,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "300.000 đ",
+    "stock": 24,
     "image": "/images/120.Bảng trắng 0.8 x 1.2 p1.jpg",
     "images": [
       "/images/120.Bảng trắng 0.8 x 1.2 p1.jpg",
@@ -1743,6 +1861,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "120.000 đ",
+    "stock": 654,
     "image": "/images/121.Nam châm bảng nhỏ p1.jpg",
     "images": [
       "/images/121.Nam châm bảng nhỏ p1.jpg",
@@ -1757,6 +1876,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "150.000 đ",
+    "stock": 523,
     "image": "/images/122.Nam châm bảng lớn p1.jpg",
     "images": [
       "/images/122.Nam châm bảng lớn p1.jpg"
@@ -1770,6 +1890,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "30.000 đ",
+    "stock": 234,
     "image": "/images/123.Phấn màu p2.jpg",
     "images": [
       "/images/123.Phấn màu p2.jpg",
@@ -1785,6 +1906,7 @@
     "category": "device",
     "sub-category": "device-board",
     "price": "25.000 đ",
+    "stock": 23,
     "image": "/images/124.Phấn trang 221 p1.jpg",
     "images": [
       "/images/124.Phấn trang 221 p1.jpg"
@@ -1798,6 +1920,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "35.000 đ",
+    "stock": 12,
     "image": "/images/125.Bấm kim 338 – 20 tờ p1.jpg",
     "images": [
       "/images/125.Bấm kim 338 – 20 tờ p1.jpg"
@@ -1811,6 +1934,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "50.000 đ",
+    "stock": 175,
     "image": "/images/126.Bấm gổ Kanex TP10 p1.jpg",
     "images": [
       "/images/126.Bấm gổ Kanex TP10 p1.jpg",
@@ -1825,6 +1949,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "150.000 đ",
+    "stock": 53,
     "image": "/images/127.Bấm kim Kanex 1213 – 100 tờ p1.jpg",
     "images": [
       "/images/127.Bấm kim Kanex 1213 – 100 tờ p1.jpg",
@@ -1840,6 +1965,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "250.000 đ",
+    "stock": 56,
     "image": "/images/128.Bấm kim Kanex 1224 – 240 tờ p1.jpg",
     "images": [
       "/images/128.Bấm kim Kanex 1224 – 240 tờ p1.jpg",
@@ -1855,6 +1981,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "30.000 đ",
+    "stock": 76,
     "image": "/images/129.Bấm kim Kanex HD10 – 10 tờ p1.jpg",
     "images": [
       "/images/129.Bấm kim Kanex HD10 – 10 tờ p1.jpg",
@@ -1870,6 +1997,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "20.000 đ",
+    "stock": 51,
     "image": "/images/130.Kim bấm Kwtrio 23-20 p1.jpg",
     "images": [
       "/images/130.Kim bấm Kwtrio 23-20 p1.jpg"
@@ -1883,6 +2011,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "25.000 đ",
+    "stock": 68,
     "image": "/images/131.Kim bấm Kwtrio no.03 p1.jpg",
     "images": [
       "/images/131.Kim bấm Kwtrio no.03 p1.jpg"
@@ -1896,6 +2025,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "15.000 đ",
+    "stock": 86,
     "image": "/images/132.Kim bấm Plus no.03 p1.jpg",
     "images": [
       "/images/132.Kim bấm Plus no.03 p1.jpg",
@@ -1910,6 +2040,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "20.000 đ",
+    "stock": 52,
     "image": "/images/133.Kim bấm Plus no.10 p1.jpg",
     "images": [
       "/images/133.Kim bấm Plus no.10 p1.jpg",
@@ -1925,6 +2056,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "30.000 đ",
+    "stock": 89,
     "image": "/images/134.Đinh ấn màu p1.jpg",
     "images": [
       "/images/134.Đinh ấn màu p1.jpg"
@@ -1938,6 +2070,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "30.000 đ",
+    "stock": 53,
     "image": "/images/135.Ghim giấy màu p1.jpg",
     "images": [
       "/images/135.Ghim giấy màu p1.jpg"
@@ -1951,6 +2084,7 @@
     "category": "device",
     "sub-category": "device-stapler",
     "price": "25.000 đ",
+    "stock": 211,
     "image": "/images/136.Ghim giấy tròn C32 p1.jpg",
     "images": [
       "/images/136.Ghim giấy tròn C32 p1.jpg"
@@ -1964,6 +2098,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "35.000 đ",
+    "stock": 42,
     "image": "/images/137.Băng keo đục 5cm p1.jpg",
     "images": [
       "/images/137.Băng keo đục 5cm p1.jpg"
@@ -1977,6 +2112,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "40.000 đ",
+    "stock": 56,
     "image": "/images/138.Băng keo da bò 5cm p1.jpg",
     "images": [
       "/images/138.Băng keo da bò 5cm p1.jpg"
@@ -1990,6 +2126,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "36.000 đ",
+    "stock": 64,
     "image": "/images/139.Băng keo 2 mặt 1.2cm p1.jpg",
     "images": [
       "/images/139.Băng keo 2 mặt 1.2cm p1.jpg"
@@ -2003,6 +2140,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "42.000 đ",
+    "stock": 63,
     "image": "/images/140.Băng keo điện p1.jpg",
     "images": [
       "/images/140.Băng keo điện p1.jpg"
@@ -2016,6 +2154,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "40.000 đ",
+    "stock": 31,
     "image": "/images/141.Băng keo ống nước.jpg",
     "images": [
       "/images/141.Băng keo ống nước.jpg"
@@ -2029,6 +2168,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "80.000 đ",
+    "stock": 64,
     "image": "/images/142.Cắt keo Dân Hoa 500 p1.jpg",
     "images": [
       "/images/142.Cắt keo Dân Hoa 500 p1.jpg"
@@ -2042,6 +2182,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "50.000 đ",
+    "stock": 63,
     "image": "/images/143.Keo dán 502 p1.jpg",
     "images": [
       "/images/143.Keo dán 502 p1.jpg"
@@ -2055,6 +2196,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "100.000 đ",
+    "stock": 61,
     "image": "/images/144.Keo con chó X66 p1.jpg",
     "images": [
       "/images/144.Keo con chó X66 p1.jpg"
@@ -2068,6 +2210,7 @@
     "category": "device",
     "sub-category": "device-tape",
     "price": "40.000 đ",
+    "stock": 75,
     "image": "/images/145.Keo sữa p1.jpg",
     "images": [
       "/images/145.Keo sữa p1.jpg"
@@ -2081,6 +2224,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "80.000 đ",
+    "stock": 53,
     "image": "/images/146.Compa Maped Study p1.jpg",
     "images": [
       "/images/146.Compa Maped Study p1.jpg",
@@ -2096,6 +2240,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "85.000 đ",
+    "stock": 124,
     "image": "/images/147.Compa Maped Graphic p1.jpg",
     "images": [
       "/images/147.Compa Maped Graphic p1.jpg",
@@ -2111,6 +2256,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "15.000 đ",
+    "stock": 53,
     "image": "/images/148.Thước cứng 20cm p1.jpg",
     "images": [
       "/images/148.Thước cứng 20cm p1.jpg",
@@ -2126,6 +2272,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "15.000 đ",
+    "stock": 21,
     "image": "/images/149.Thước cứng 30cm p1.jpg",
     "images": [
       "/images/149.Thước cứng 30cm p1.jpg",
@@ -2141,6 +2288,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "20.000 đ",
+    "stock": 532,
     "image": "/images/150.Thước dây cuộn p1.jpg",
     "images": [
       "/images/150.Thước dây cuộn p1.jpg"
@@ -2154,6 +2302,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "10.000 đ",
+    "stock": 32,
     "image": "/images/151.Thước WinQ p1.jpg",
     "images": [
       "/images/151.Thước WinQ p1.jpg",
@@ -2169,6 +2318,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "15.000 đ",
+    "stock": 63,
     "image": "/images/152.Thước dẻo WinQ 30cm p1.jpg",
     "images": [
       "/images/152.Thước dẻo WinQ 30cm p1.jpg"
@@ -2182,6 +2332,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "20.000 đ",
+    "stock": 86,
     "image": "/images/153.Thước vẽ đường cong parabol p1.jpg",
     "images": [
       "/images/153.Thước vẽ đường cong parabol p1.jpg"
@@ -2195,6 +2346,7 @@
     "category": "device",
     "sub-category": "device-ruler",
     "price": "30.000 đ",
+    "stock": 42,
     "image": "/images/154.Thước êke.jpg",
     "images": [
       "/images/154.Thước êke.jpg"
