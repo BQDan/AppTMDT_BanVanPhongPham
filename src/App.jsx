@@ -17,7 +17,7 @@ import Order from "./pages/Order.jsx";
 import OrderDone from "./pages/OrderDone.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { RequiredAuth } from "./routes/Custom.jsx";
-import MainLayout from './components/layout/MainLayout.jsx';
+import MainLayout from "./components/layout/MainLayout.jsx";
 import { useAuth } from "./hooks/useAuth";
 import "./css/catalog-session.css";
 import Footer from "./components/layout/Footer";
@@ -47,13 +47,30 @@ function AccountAwareProducts() {
     const navigate = useNavigate();
 
     return (
-        <div className={isAuthenticated ? "catalog-session is-authenticated" : "catalog-session"}>
+        <div
+            className={
+                isAuthenticated
+                    ? "catalog-session is-authenticated"
+                    : "catalog-session"
+            }
+        >
             {isAuthenticated && (
                 <div className="catalog-account-bar" role="status">
-                    <span>Đang đăng nhập: <strong>{user.name}</strong> ({user.email})</span>
+                    <span>
+                        Đang đăng nhập: <strong>{user.name}</strong> (
+                        {user.email})
+                    </span>
                     <div>
                         <Link to="/account/orders">Đơn hàng của tôi</Link>
-                        <button type="button" onClick={() => { logout(); navigate("/login"); }}>Đăng xuất</button>
+                        <button
+                            type="button"
+                            onClick={() => {
+                                logout();
+                                navigate("/login");
+                            }}
+                        >
+                            Đăng xuất
+                        </button>
                     </div>
                 </div>
             )}
@@ -65,25 +82,29 @@ function AccountAwareProducts() {
 function App() {
     return (
         <>
-        <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/login" element={<LoginPage />} />
-            <Route path="/register" element={<RegisterPage />} />
-            <Route path="/products" element={<AccountAwareProducts />} />
-            <Route path="/products/:id" element={<ProductDetail />} />
-            <Route element={<MainLayout />}>
-                <Route path="/cart" element={<Cart />} />
+            <Routes>
+                <Route path="/" element={<HomePage />} />
+                <Route path="/login" element={<LoginPage />} />
+                <Route path="/register" element={<RegisterPage />} />
+                <Route path="/products" element={<AccountAwareProducts />} />
+                <Route path="/products/:id" element={<ProductDetail />} />
+                <Route element={<MainLayout />}>
+                    <Route path="/cart" element={<Cart />} />
 
-                <Route element={<RequiredAuth />}>
-                    <Route path="/checkout" element={<Checkout />} />
-                    <Route path="/account/orders" element={<Order />} />
-                    <Route path="/order-done/:id" element={<OrderDone />} />
+                    <Route element={<RequiredAuth />}>
+                        <Route path="/checkout" element={<Checkout />} />
+                        <Route path="/account/orders" element={<Order />} />
+                        <Route
+                            path="/order-done/:id"
+                            element={<OrderDone />}
+                        />
+                    </Route>
                 </Route>
-            </Route>
 
-            <Route path="*" element={<NotFound />} />
-        </Routes>
-
+                <Route path="*" element={<NotFound />} />
+            </Routes>
+            <BackToTop />
+        </>
     );
 }
 
