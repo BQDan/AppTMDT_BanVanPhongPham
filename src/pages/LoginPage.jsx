@@ -10,6 +10,7 @@ function LoginPage() {
     const [email, setEmail] = useState("");
     const [password, setPassword] = useState("");
     const [error, setError] = useState("");
+    const [showPassword, setShowPassword] = useState(false);
 
     const handleLogin = (event) => {
         event.preventDefault();
@@ -54,16 +55,31 @@ function LoginPage() {
                         />
                     </div>
 
+
                     <div className="form-group">
                         <label htmlFor="password">Mật khẩu</label>
                         <input
                             id="password"
-                            type="password"
+                            type={showPassword ? "text" : "password"}
                             placeholder="Nhập mật khẩu"
                             value={password}
                             onChange={(event) => setPassword(event.target.value)}
                         />
+                        <button
+                            type="button"
+                            onClick={() => setShowPassword(!showPassword)}
+                            style={{
+                                background: "none",
+                                border: "none",
+                                color: "#2563eb",
+                                cursor: "pointer",
+                                marginTop: "8px"
+                            }}
+                        >
+                            {showPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
+                        </button>
                     </div>
+
 
                     <div className="auth-options">
                         <label className="remember">

@@ -9,7 +9,7 @@ import '../css/account.css';
 export default function Cart()
 {
     const {lines, subtotal, increase, decrease, setQty, removeItem, clearCart} = useCart();
-    const {user, isAuthenticated} = useAuth();
+    const {isAuthenticated} = useAuth();
     const navigate = useNavigate();
     const shipping = shippingFor(subtotal);
     
