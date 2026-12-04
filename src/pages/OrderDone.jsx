@@ -20,8 +20,8 @@ export default function OrderDone()
             <p>Giao tới: {order.info.fullName} - {order.info.phone}<br />{order.info.address}, {order.info.city}</p>
             <p className="muted-text">Đơn hàng thuộc tài khoản {order.customer?.email || order.info.email}</p>
             <div className='row-gap'>
-                <Link to='/account/orders' className='btn btn-primary'>Xem đơn hàng</Link>
-                <Link to='/products' className='btn btn-ghost'>Tiếp tục mua hàng</Link>
+                <Link to='/account/orders' className='btn-order-primary'>Xem đơn hàng</Link>
+                <Link to='/products' className='btn-continue-shopping'>Tiếp tục mua hàng</Link>
             </div>
         </section>
     );

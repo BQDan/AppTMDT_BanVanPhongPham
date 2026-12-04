@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Link, Navigate, useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 
 import { useCart } from "../hooks/useCart";
 import { useAuth } from "../hooks/useAuth";
@@ -81,13 +81,6 @@ export default function Checkout() {
 
     return (
         <section className="cart-page">
-            <h1>Thông tin đặt hàng</h1>
-
-            <p className="account-note">
-                Đặt hàng bằng tài khoản <b>{user.name}</b> ({user.email}). Đơn hàng sẽ có trong mục{' '}
-                <Link to='/account/orders'>Đơn hàng của tôi</Link>
-            </p>
-
             {errors._ && (
                 <div className="alert alert-error" role="alert">
                     {errors._}
@@ -242,17 +235,19 @@ export default function Checkout() {
                         </div>
                     </dl>
 
-                    <button
-                        type="submit"
-                        className="btn btn-primary btn-block"
-                        disabled={submitting}
-                    >
-                        {submitting ? 'Đang xử lý...' : 'Xác nhận đặt hàng'}
-                    </button>
+                    <div className="checkout-actions">
+                        <button
+                            type="submit"
+                            className="btn-order-primary"
+                            disabled={submitting}
+                        >
+                            {submitting ? 'Đang xử lý...' : 'Xác nhận đặt hàng'}
+                        </button>
 
-                    <Link to="/cart" className="btn btn-ghost btn-block">
-                        Quay lại giỏ hàng
-                    </Link>
+                        <button type="button" className="btn-order-secondary" onClick={() => navigate("/cart")}>
+                            Quay lại giỏ hàng
+                        </button>
+                    </div>
                 </aside>
             </form>
         </section>

@@ -39,7 +39,7 @@ export default function Orders()
                         <strong>{formatVND(o.total)}</strong>
                     </footer>
                     {o.status === 'pending' && (
-                        <button type='button' className='btn btn-ghost danger'
+                        <button type='button' className='btn-cancel-order'
                             onClick={() => {if(window.confirm('Huỷ đơn hàng này?')) cancelOrder(o.id); }}>
                             Huỷ đơn
                         </button>

@@ -1,4 +1,4 @@
-import { Link, useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import { useCart, MAX_QTY } from '../hooks/useCart';
 import { useAuth } from '../hooks/useAuth';
 import { CATEGORY_NAMES, FREE_SHIP_FROM, shippingFor } from "../lib/constants";
@@ -19,12 +19,7 @@ export default function Cart()
             <section className="cart-empty">
                 <div className="cart-empty-icon">🛒</div>
                 <h1>Giỏ hàng đang trống</h1>
-                <p>
-                    {isAuthenticated
-                        ? `Giỏ hàng của ${user.email} chưa có sản phẩm.`
-                        : 'Hãy chọn thêm sản phẩm'}
-                </p>
-                <Link to='/products' className="btn btn-primary">Tiếp tục mua sắm</Link>
+                <button type="button" className="btn-continue-shopping" onClick={() => navigate('/products')}>Tiếp tục mua sắm</button>
             </section>
         );
     }
@@ -38,19 +33,6 @@ export default function Cart()
     const goCheckOut = () => navigate('/checkout');
     return (
         <section className="cart-page">
-            <h1>Giỏ hàng <span className="muted">({lines.length} loại sản phẩm)</span></h1>
-            
-            {isAuthenticated ? (
-                <p className="account-note">
-                    Giỏ hàng của <b>{user.name}</b> ({user.email}) - được lưu lại cho lần đăng nhập sau.
-                </p>
-            ) : (
-                <p className="account-note guest">
-                    Bạn chưa đăng nhập. <Link to='/login' state={{ from: '/cart' }}>Đăng nhập</Link> hoặc{''}
-                    <Link to='/register' state={{ from: '/cart' }}>Đăng ký</Link> để lưu giỏ hàng vào tài khoản và đặt hàng.
-                </p>
-            )}
-
             <div className="cart-layout">
                 <div className="cart-list">
                     <div className="cart-head">
@@ -119,10 +101,10 @@ export default function Cart()
                     ))}
 
                     <div className="cart-actions">
-                        <Link to='/products' className="btn btn-ghost">Tiếp tục mua sắm</Link>
+                        <button type="button" className="btn-continue-shopping" onClick={() => navigate('/products')}>Tiếp tục mua sắm</button>
                         <button 
                             type="button" 
-                            className="btn btn-ghost danger"
+                            className="btn-clear-cart"
                             onClick={() => {
                                 if(window.confirm('Xoá hết giỏ hàng?')) clearCart();
                             }}
@@ -144,7 +126,7 @@ export default function Cart()
                     )}
                     <button
                         type="button" 
-                        className="btn btn-primary btn-block"
+                        className="btn btn-order-primary btn-block"
                         onClick={goCheckOut}
                     >
                         {isAuthenticated ? 'Tiến hành đặt hàng' : 'Đăng nhập để đặt hàng'}
