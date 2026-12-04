@@ -18,6 +18,10 @@ import OrderDone from "./pages/OrderDone.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { RequiredAuth } from "./routes/Custom.jsx";
 import MainLayout from './components/layout/MainLayout.jsx';
+import "./css/catalog-session.css";
+import Footer from "./components/layout/Footer";
+import ProductDetail from "./ProductDetail";
+
 function HomePage() {
     return (
         <>
@@ -31,6 +35,7 @@ function HomePage() {
                 <h1>Chào mừng đến với VHD Store</h1>
                 <p>Cửa hàng văn phòng phẩm của chúng tôi</p>
             </main>
+            <Footer />
         </>
     );
 }
@@ -48,12 +53,13 @@ function AccountAwareProducts() {
 
 function App() {
     return (
+        <>
         <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/login" element={<LoginPage />} />
             <Route path="/register" element={<RegisterPage />} />
             <Route path="/products" element={<AccountAwareProducts />} />
-
+            <Route path="/products/:id" element={<ProductDetail />} />
             <Route element={<MainLayout />}>
                 <Route path="/cart" element={<Cart />} />
 
