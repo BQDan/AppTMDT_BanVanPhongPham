@@ -1,17 +1,36 @@
 import { useNavigate } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
 import { useCart, MAX_QTY } from '../hooks/useCart';
 import { useAuth } from '../hooks/useAuth';
 import { CATEGORY_NAMES, FREE_SHIP_FROM, shippingFor } from "../lib/constants";
 import { formatVND } from '../lib/format';
 import '../css/cart.css';
 import '../css/account.css';
+import { loadProducts } from "../store/productsSlice";
 
 export default function Cart()
 {
     const {lines, subtotal, increase, decrease, setQty, removeItem, clearCart} = useCart();
     const {isAuthenticated} = useAuth();
     const navigate = useNavigate();
+    const dispatch = useDispatch();
+    const productsStatus = useSelector((state) => state.products.status);
+    const productsError = useSelector((state) => state.products.error);
     const shipping = shippingFor(subtotal);
+
+    if (productsStatus === 'idle' || productsStatus === 'loading') {
+        return <section className="cart-empty" role="status">Đang tải giỏ hàng...</section>;
+    }
+
+    if (productsStatus === 'failed') {
+        return (
+            <section className="cart-empty" role="alert">
+                <h1>Không thể tải giỏ hàng</h1>
+                <p>{productsError}</p>
+                <button type="button" className="btn-continue-shopping" onClick={() => dispatch(loadProducts())}>Thử tải lại</button>
+            </section>
+        );
+    }
     
     if(!lines.length)
     {

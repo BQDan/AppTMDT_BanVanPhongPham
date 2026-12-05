@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
 
-import { PRODUCTS } from "./data/products";
+import { loadProducts } from "./store/productsSlice";
 import { useCart } from "./hooks/useCart";
 import { formatVND } from "./lib/format";
 import { MAX_QTY } from "./lib/constants";
@@ -102,13 +103,32 @@ const parseDescription = (description, productName) => {
 export default function ProductDetail() {
     const { id } = useParams();
     const navigate = useNavigate();
+    const dispatch = useDispatch();
     const { addItem, count, lines } = useCart();
+    const { items: productsData, status: productsStatus, error: productsError } = useSelector((state) => state.products);
 
-    const product = PRODUCTS.find((item) => item.id === id);
+    const product = productsData.find((item) => item.id === id);
 
     const [selectedImage, setSelectedImage] = useState("");
     const [quantity, setQuantity] = useState(1);
     const [addedSuccess, setAddedSuccess] = useState(false);
+
+    if (productsStatus === "loading" || productsStatus === "idle") {
+        return <div className="vhd-store-app"><div className="container detail-not-found" role="status">Đang tải thông tin sản phẩm...</div><Footer /></div>;
+    }
+
+    if (productsStatus === "failed") {
+        return (
+            <div className="vhd-store-app">
+                <div className="container detail-not-found" role="alert">
+                    <h2>Không tải được sản phẩm</h2>
+                    <p>{productsError}</p>
+                    <button type="button" className="btn-back-store" onClick={() => dispatch(loadProducts())}>Thử tải lại</button>
+                </div>
+                <Footer />
+            </div>
+        );
+    }
 
     if (!product) {
         return (
@@ -149,7 +169,7 @@ export default function ProductDetail() {
         product.name
     );
 
-    const relatedProducts = PRODUCTS.filter(
+    const relatedProducts = productsData.filter(
         (item) => item.category === product.category && item.id !== product.id
     ).slice(0, 4);
 

@@ -1,7 +1,8 @@
 import { useRef, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
 
-import { PRODUCTS } from "./data/products";
+import { loadProducts } from "./store/productsSlice";
 import { useCart } from "./hooks/useCart";
 import { formatVND } from "./lib/format";
 import { MAX_QTY } from "./lib/constants";
@@ -30,7 +31,8 @@ const removeVietnameseTones = (str) => {
 };
 
 export default function App() {
-    const productsData = PRODUCTS;
+    const dispatch = useDispatch();
+    const { items: productsData, status: productsStatus, error: productsError } = useSelector((state) => state.products);
     const { addItem, count, lines } = useCart();
     const [searchParams, setSearchParams] = useSearchParams();
 
@@ -474,7 +476,16 @@ export default function App() {
                             </div>
                         </div>
 
-                        {currentProducts.length === 0 ? (
+                        {productsStatus === "loading" || productsStatus === "idle" ? (
+                            <div className="no-results" role="status">Đang tải sản phẩm...</div>
+                        ) : productsStatus === "failed" ? (
+                            <div className="no-results" role="alert">
+                                <p>{productsError}</p>
+                                <button type="button" className="btn-reset-filter" onClick={() => dispatch(loadProducts())}>
+                                    Thử tải lại
+                                </button>
+                            </div>
+                        ) : currentProducts.length === 0 ? (
                             <div className="no-results">
                                 <p>
                                     Không tìm thấy sản phẩm nào phù hợp với bộ

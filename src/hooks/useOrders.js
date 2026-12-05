@@ -25,7 +25,7 @@ export function useOrders()
         orders,
         lastShipping,
         getOrder: (id) => orders.find((od) => od.id === id) || null,
-        placeOrder: (infor, items) => dispatch(OD.placeOrder(infor, items)),
+        placeOrder: (info) => dispatch(OD.placeOrder(info)),
         cancelOrder: (id) => dispatch(OD.cancelOrder(id)),
     }), [orders, lastShipping, dispatch]);
 }
