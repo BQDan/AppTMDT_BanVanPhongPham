@@ -169,7 +169,6 @@
     }
 }
 
-/* The catalog uses the shared site chrome, so hide its embedded duplicate bars. */
 .catalog-session > .vhd-store-app > .top-bar,
 .catalog-session > .vhd-store-app > .main-header,
 .catalog-session > .vhd-store-app > .nav-bar {

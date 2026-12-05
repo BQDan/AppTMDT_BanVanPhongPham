@@ -1,8 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit';
 import { KEYS, readJSON } from '../lib/storage';
-import { ORDER_STATUS, PAYMENTS, shippingFor } from '../lib/constants';
+import { MAX_QTY, ORDER_STATUS, PAYMENTS, shippingFor } from '../lib/constants';
 import { cleanText, isValidName, isValidEmail, isValidPhone, isValidAddress, isNotEmpty} from '../lib/valid';
-import { getProduct } from '../data/products';
 import { selectCurrentUser } from './authSlice';
 import { clearCart, selectCartItems } from './cartSlice';
 
@@ -71,6 +70,8 @@ export const placeOrder = (rawInfo) => (dispatch, getState) => {
 
     const cart = selectCartItems(state);
     if(!cart.length) return { ok: false, errors:{ _: 'Giỏ hàng đang trống.'}};
+    const catalog = state.products.items;
+    if (!catalog.length) return { ok: false, errors: { _: 'Chưa tải được dữ liệu sản phẩm. Vui lòng tải lại trang và thử lại.' } };
 
     const info = {
         fullName: cleanText(rawInfo.fullName, 60),
@@ -85,11 +86,13 @@ export const placeOrder = (rawInfo) => (dispatch, getState) => {
 
     const items = [];
     const problems = [];
-    for (const ci of cart) {
-        const p = getProduct(ci.id);
-        if (!p || p.stock < 1) problems.push(`"${p ? p.name : ci.id}" hiện không còn hàng.`);
-        else if (ci.qty < 1 || ci.qty > p.stock) problems.push(`"${p.name}" chỉ còn ${p.stock} sản phẩm.`);
-        else items.push({ id: p.id, name: p.name, price: p.price, qty: ci.qty, image: p.image });
+    for (const c of cart) {
+        const p = catalog.find((product) => product.id === String(c.id));
+        if (!p || p.stock < 1) problems.push(`"${p ? p.name : c.id}" hiện không còn hàng.`);
+        else if (!Number.isInteger(c.qty) || c.qty < 1 || c.qty > Math.min(p.stock, MAX_QTY)) {
+            problems.push(`"${p.name}" chỉ có thể đặt từ 1 đến ${Math.min(p.stock, MAX_QTY)} sản phẩm.`);
+        }
+        else items.push({ id: p.id, name: p.name, price: p.price, qty: c.qty, image: p.image });
     }
     if(problems.length) errors._ = problems.join(' ');
     if (Object.keys(errors).length) return { ok: false, errors };

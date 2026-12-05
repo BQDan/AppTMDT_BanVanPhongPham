@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { useDispatch } from "react-redux";
 import { Routes, Route } from "react-router-dom";
 import TopBar from "./components/layout/TopBar";
 import Header from "./components/layout/Header";
@@ -18,9 +20,9 @@ import OrderDone from "./pages/OrderDone.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import { RequiredAuth } from "./routes/Custom.jsx";
 import MainLayout from './components/layout/MainLayout.jsx';
-import "./css/catalog-session.css";
 import Footer from "./components/layout/Footer";
 import ProductDetail from "./ProductDetail";
+import { loadProducts } from "./store/productsSlice";
 
 function HomePage() {
     return (
@@ -52,6 +54,12 @@ function AccountAwareProducts() {
 }
 
 function App() {
+    const dispatch = useDispatch();
+
+    useEffect(() => {
+        dispatch(loadProducts());
+    }, [dispatch]);
+
     return (
         <>
         <Routes>

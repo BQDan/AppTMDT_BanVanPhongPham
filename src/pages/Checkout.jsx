@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
 
 import { useCart } from "../hooks/useCart";
 import { useAuth } from "../hooks/useAuth";
@@ -8,12 +9,15 @@ import { PAYMENTS, shippingFor } from "../lib/constants";
 import { formatVND } from "../lib/format";
 import "../css/cart.css";
 import '../css/account.css';
+import { loadProducts } from "../store/productsSlice";
 
 export default function Checkout() {
     const { user } = useAuth();
     const { lines, subtotal } = useCart();
     const { placeOrder, lastShipping } = useOrders();
     const navigate = useNavigate();
+    const dispatch = useDispatch();
+    const { status: productsStatus, error: productsError } = useSelector((state) => state.products);
 
     const [form, setForm] = useState({
         fullName: user?.name || "",
@@ -29,6 +33,20 @@ export default function Checkout() {
     // vì sau khi đặt xong thì giỏ sẽ bị xoá
     // ngăn tự chuyển trang về cart trước khi qua order-done
     const [placed, setPlaced] = useState(false);
+
+    if (productsStatus === 'idle' || productsStatus === 'loading') {
+        return <section className="cart-empty" role="status">Đang tải dữ liệu sản phẩm...</section>;
+    }
+
+    if (productsStatus === 'failed') {
+        return (
+            <section className="cart-empty" role="alert">
+                <h1>Không thể tải sản phẩm để đặt hàng</h1>
+                <p>{productsError}</p>
+                <button type="button" className="btn-continue-shopping" onClick={() => dispatch(loadProducts())}>Thử tải lại</button>
+            </section>
+        );
+    }
 
     if (!lines.length && !placed) {
         return <Navigate to="/cart" replace />;

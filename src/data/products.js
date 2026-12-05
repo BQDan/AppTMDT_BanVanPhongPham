@@ -1,11 +1,24 @@
-import catalog from '../../products.json';
+const PRODUCTS_API = `${import.meta.env.VITE_PRODUCTS_API || "http://localhost:3001"}/products`;
 
-export const PRODUCTS = catalog.map((product) => ({
-    ...product,
-    id: String(product.id),
-    price: Number(String(product.price).replace(/[^\d]/g, '')),
-    stock: product.stock ?? (product.status === 'Còn hàng' ? 99 : 0),
-}));
+export function normalizeProduct(product) {
+    return {
+        ...product,
+        id: String(product.id),
+        price: Number(String(product.price).replace(/[^\d]/g, "")),
+        stock: Number(product.stock ?? (product.status === "Còn hàng" ? 99 : 0)),
+    };
+}
 
-export const getProduct = (id) =>
-    PRODUCTS.find((product) => String(product.id) === String(id)) ?? null;
+export async function fetchProducts() {
+    const response = await fetch(PRODUCTS_API);
+    if (!response.ok) {
+        throw new Error(`Không thể tải danh sách sản phẩm (HTTP ${response.status}).`);
+    }
+
+    const products = await response.json();
+    if (!Array.isArray(products)) {
+        throw new Error("API sản phẩm trả về dữ liệu không hợp lệ.");
+    }
+
+    return products.map(normalizeProduct);
+}

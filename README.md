@@ -39,6 +39,14 @@ Start the development server:
 npm run dev
 ```
 
+Start the mock product API in a separate terminal:
+
+```bash
+npm run server
+```
+
+The API serves the product catalog at `http://localhost:3001/products`. Start it before opening the product list, product details, cart, or checkout pages.
+
 Build the project:
 
 ```bash
