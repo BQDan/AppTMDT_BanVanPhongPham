@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { useState } from "react";
 import { useOrders } from "../hooks/useOrders";
 import { ORDER_STATUS, PAYMENTS } from '../lib/constants';
 import { formatVND } from '../lib/format';
@@ -8,6 +8,20 @@ import '../css/account.css';
 export default function Orders()
 {
     const {orders, cancelOrder} = useOrders();
+    const [cancelError, setCancelError] = useState("");
+    const [cancellingId, setCancellingId] = useState(null);
+
+    const handleCancel = async (id) => {
+        if (!window.confirm("Huỷ đơn hàng này?")) return;
+
+        setCancelError("");
+        setCancellingId(id);
+
+        const result = await cancelOrder(id);
+
+        setCancellingId(null);
+        if (!result.ok) setCancelError(result.error);
+    };
     if(!orders.length)
     {
         return (
@@ -20,6 +34,7 @@ export default function Orders()
     return (
         <section className='cart-page'>
             <h1>Đơn hàng của tôi</h1>
+            {cancelError && <p role="alert">{cancelError}</p>}
             {orders.map((o) =>(
                 <article className='order-card' key={o.id}>
                     <header>

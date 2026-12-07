@@ -1,4 +1,6 @@
 import { createSlice } from '@reduxjs/toolkit';
+import { setProductStock } from "../data/products";
+import { stockUpdated } from "./productsSlice";
 import { KEYS, readJSON } from '../lib/storage';
 import { MAX_QTY, ORDER_STATUS, PAYMENTS, shippingFor } from '../lib/constants';
 import { cleanText, isValidName, isValidEmail, isValidPhone, isValidAddress, isNotEmpty} from '../lib/valid';
@@ -63,7 +65,7 @@ const newOrderId = (all) => {
     return id;
 };
 
-export const placeOrder = (rawInfo) => (dispatch, getState) => {
+export const placeOrder = (rawInfo) => async (dispatch, getState) => {
     const state = getState();
     const user = selectCurrentUser(state);
     if (!user) return { ok: false, errors: { _: 'Phiên đăng nhập hết hạn, vui lòng đăng nhập lại để đặt hàng.' } };
@@ -111,16 +113,99 @@ export const placeOrder = (rawInfo) => (dispatch, getState) => {
         status: 'pending',
         createdAt: Date.now(),
     };
+    const changedStocks = [];
+
+    try {
+        for (const item of items) {
+            const product = catalog.find((p) => p.id === item.id);
+            const newStock = product.stock - item.qty;
+
+            await setProductStock(product.id, newStock);
+
+            changedStocks.push({
+                id: product.id,
+                stock: product.stock,
+            });
+
+            dispatch(stockUpdated({
+                id: product.id,
+                stock: newStock,
+            }));
+        }
+    } catch (error) {
+        // Nếu cập nhật một sản phẩm thất bại, cố gắng hoàn lại các sản phẩm
+        // đã cập nhật trước đó để đơn chưa được tạo với tồn kho lệch.
+        for (const previous of changedStocks.slice().reverse()) {
+            try {
+                await setProductStock(previous.id, previous.stock);
+                dispatch(stockUpdated(previous));
+            } catch (rollbackError) {
+                console.error("Không thể hoàn tác tồn kho:", rollbackError);
+            }
+        }
+
+        return {
+            ok: false,
+            errors: {
+                _: error.message || "Không cập nhật được tồn kho. Vui lòng thử lại.",
+            },
+        };
+    }
     dispatch(orderAdded(order));
     dispatch(clearCart());
     return { ok: true, order };
 };
-
-export const cancelOrder = (id) => (dispatch, getState) => {
+export const cancelOrder = (id) => async (dispatch, getState) => {
     const state = getState();
     const user = selectCurrentUser(state);
-    const o = state.orders.all.find((x) => x.id === id);
-    if (!user || !o || o.userId !== user.id || o.status !== 'pending') return false;
+    const order = state.orders.all.find((item) => item.id === id);
+
+    if (!user || !order || order.userId !== user.id || order.status !== "pending") {
+        return { ok: false, error: "Không thể hủy đơn hàng này." };
+    }
+
+    const changedStocks = [];
+
+    try {
+        for (const item of order.items) {
+            const product = state.products.items.find(
+                (p) => p.id === String(item.id)
+            );
+
+            if (!product) {
+                throw new Error(`Không tìm thấy sản phẩm ${item.name}.`);
+            }
+
+            const newStock = product.stock + item.qty;
+
+            await setProductStock(product.id, newStock);
+
+            changedStocks.push({
+                id: product.id,
+                stock: product.stock,
+            });
+
+            dispatch(stockUpdated({
+                id: product.id,
+                stock: newStock,
+            }));
+        }
+    } catch (error) {
+        for (const previous of changedStocks.slice().reverse()) {
+            try {
+                await setProductStock(previous.id, previous.stock);
+                dispatch(stockUpdated(previous));
+            } catch (rollbackError) {
+                console.error("Không thể hoàn tác tồn kho:", rollbackError);
+            }
+        }
+
+        return {
+            ok: false,
+            error: error.message || "Không cập nhật được tồn kho.",
+        };
+    }
+
     dispatch(orderCancelled(id));
-    return true;
+    return { ok: true };
 };

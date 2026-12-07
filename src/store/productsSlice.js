@@ -18,7 +18,12 @@ export const loadProducts = createAsyncThunk(
 const productsSlice = createSlice({
     name: "products",
     initialState: { items: [], status: "idle", error: null },
-    reducers: {},
+    reducers: {
+        stockUpdated(state, { payload }) {
+            const product = state.items.find((item) => item.id === payload.id);
+            if (product) product.stock = payload.stock;
+        },
+    },
     extraReducers: (builder) => {
         builder
             .addCase(loadProducts.pending, (state) => {
@@ -36,5 +41,5 @@ const productsSlice = createSlice({
             });
     },
 });
-
+export const { stockUpdated } = productsSlice.actions;
 export default productsSlice.reducer;

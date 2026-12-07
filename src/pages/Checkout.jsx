@@ -69,12 +69,13 @@ export default function Checkout() {
         }));
     };
 
-    const onSubmit = (event) => {
+
+        const onSubmit = async (event) => {
         event.preventDefault();
         if(submitting || placed) return;
         setSubmitting(true);
 
-        const response = placeOrder(form);
+            const response = await placeOrder(form);
 
         if (!response.ok) {
             setSubmitting(false);
