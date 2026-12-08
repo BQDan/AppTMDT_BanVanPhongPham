@@ -25,7 +25,6 @@ import { loadProducts } from "./store/productsSlice";
 import "./components/layout/Layout.css";
 import "./components/home/Home.css";
 import "./Auth.css";
-import "./css/catalog-session.css";
 
 function HomePage() {
     return (
