@@ -506,6 +506,18 @@ export default function App() {
                                     const unavailable =
                                         product.stock < 1 || cartQty >= maxQty;
 
+                                    const thumbnail =
+                                        product.image ||
+                                        (Array.isArray(product.images)
+                                            ? product.images[0]
+                                            : "") ||
+                                        "https://placehold.co/400x400?text=VHD+Store";
+
+                                    const formattedOldPrice =
+                                        typeof product.oldPrice === "number"
+                                            ? formatVND(product.oldPrice)
+                                            : product.oldPrice;
+
                                     return (
                                         <article
                                             key={product.id}
@@ -520,14 +532,22 @@ export default function App() {
                                                 }}
                                             >
                                                 <img
-                                                    src={product.image}
+                                                    src={thumbnail}
                                                     alt={product.name}
                                                     className="product-img"
+                                                    loading="lazy"
+                                                    onError={(e) => {
+                                                        e.currentTarget.onerror =
+                                                            null;
+                                                        e.currentTarget.src =
+                                                            "https://placehold.co/400x400?text=VHD+Store";
+                                                    }}
                                                 />
                                                 <span className="badge-stock">
                                                     {unavailable
                                                         ? "Đã đạt số lượng tối đa"
-                                                        : product.status}
+                                                        : product.status ||
+                                                        "Còn hàng"}
                                                 </span>
                                             </Link>
 
@@ -545,8 +565,12 @@ export default function App() {
                                                     </Link>
                                                 </h3>
 
-                                                <p className="product-desc">
-                                                    {product.description}
+                                                <p
+                                                    className="product-desc"
+                                                    title={product.description}
+                                                >
+                                                    {product.description ||
+                                                        "Đang cập nhật mô tả sản phẩm."}
                                                 </p>
 
                                                 <div className="price-box">
@@ -554,9 +578,9 @@ export default function App() {
                                                         {formatVND(product.price)}
                                                     </span>
 
-                                                    {product.oldPrice && (
+                                                    {formattedOldPrice && (
                                                         <span className="product-old-price">
-                                                            {product.oldPrice}
+                                                            {formattedOldPrice}
                                                         </span>
                                                     )}
                                                 </div>
