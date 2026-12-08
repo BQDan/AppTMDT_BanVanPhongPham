@@ -92,9 +92,12 @@ export default function App() {
 
             const productName = removeVietnameseTones(product.name);
             const productDesc = removeVietnameseTones(product.description);
+            const productBrand = removeVietnameseTones(product.brand);
 
             return (
-                productName.includes(keyword) || productDesc.includes(keyword)
+                productName.includes(keyword) ||
+                productDesc.includes(keyword) ||
+                productBrand.includes(keyword)
             );
         })
         .sort((a, b) => {
