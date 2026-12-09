@@ -6,6 +6,9 @@ import { loadProducts } from "./store/productsSlice";
 import { useCart } from "./hooks/useCart";
 import { formatVND } from "./lib/format";
 import { MAX_QTY } from "./lib/constants";
+import TopBar from "./components/layout/TopBar";
+import Header from "./components/layout/Header";
+import Navbar from "./components/layout/Navbar";
 import Footer from "./components/layout/Footer";
 import "./ProductDetail.css";
 
@@ -104,7 +107,7 @@ export default function ProductDetail() {
     const { id } = useParams();
     const navigate = useNavigate();
     const dispatch = useDispatch();
-    const { addItem, count, lines } = useCart();
+    const { addItem, lines } = useCart();
     const { items: productsData, status: productsStatus, error: productsError } = useSelector((state) => state.products);
 
     const product = productsData.find((item) => item.id === id);
@@ -114,16 +117,31 @@ export default function ProductDetail() {
     const [addedSuccess, setAddedSuccess] = useState(false);
 
     if (productsStatus === "loading" || productsStatus === "idle") {
-        return <div className="vhd-store-app"><div className="container detail-not-found" role="status">Đang tải thông tin sản phẩm...</div><Footer /></div>;
+        return (
+            <div className="vhd-store-app">
+                <TopBar />
+                <Header />
+                <Navbar />
+                <div className="container detail-not-found" role="status">
+                    Đang tải thông tin sản phẩm...
+                </div>
+                <Footer />
+            </div>
+        );
     }
 
     if (productsStatus === "failed") {
         return (
             <div className="vhd-store-app">
+                <TopBar />
+                <Header />
+                <Navbar />
                 <div className="container detail-not-found" role="alert">
                     <h2>Không tải được sản phẩm</h2>
                     <p>{productsError}</p>
-                    <button type="button" className="btn-back-store" onClick={() => dispatch(loadProducts())}>Thử tải lại</button>
+                    <button type="button" className="btn-back-store" onClick={() => dispatch(loadProducts())}>
+                        Thử tải lại
+                    </button>
                 </div>
                 <Footer />
             </div>
@@ -133,6 +151,9 @@ export default function ProductDetail() {
     if (!product) {
         return (
             <div className="vhd-store-app">
+                <TopBar />
+                <Header />
+                <Navbar />
                 <div className="container detail-not-found">
                     <h2>Không tìm thấy sản phẩm</h2>
                     <p>
@@ -169,9 +190,9 @@ export default function ProductDetail() {
         product.name
     );
 
-    const relatedProducts = productsData.filter(
-        (item) => item.category === product.category && item.id !== product.id
-    ).slice(0, 4);
+    const relatedProducts = productsData
+        .filter((item) => item.category === product.category && item.id !== product.id)
+        .slice(0, 4);
 
     const handleDecrease = () => {
         setQuantity((prev) => (prev > 1 ? prev - 1 : 1));
@@ -204,69 +225,14 @@ export default function ProductDetail() {
 
     return (
         <div className="vhd-store-app">
-            <div className="top-bar">
-                <div className="container top-bar-container">
-                    <div className="top-left">
-                        <span>Chào mừng bạn đến Website của VHD Store!</span>
-                        <span className="sep">|</span>
-                        <span>
-                            Email:{" "}
-                            <a href="mailto:dvkhatvhdstore.com.vn">
-                                dvkhatvhdstore.com.vn
-                            </a>
-                        </span>
-                    </div>
-                    <div className="top-right">
-                        <Link to="/login">Đăng nhập</Link>
-                        <Link to="/register">Đăng ký</Link>
-                        <a href="#contact">Liên hệ</a>
-                    </div>
-                </div>
-            </div>
-
-            <header className="main-header">
-                <div className="container header-container">
-                    <Link
-                        to="/products"
-                        className="logo-box"
-                        aria-label="VHD Store"
-                    >
-                        <div className="logo-badge">VHD</div>
-                        <span className="logo-text">STORE</span>
-                    </Link>
-
-                    <div className="detail-header-nav">
-                        <Link to="/products" className="back-link">
-                            ← Quay lại danh sách sản phẩm
-                        </Link>
-                    </div>
-
-                    <div className="header-actions">
-                        <div className="action-item hotline">
-                            <span className="action-icon phone">📞</span>
-                            <div className="action-info">
-                                <span className="label">Gọi đặt hàng</span>
-                                <span className="value">024.2246.2003</span>
-                            </div>
-                        </div>
-
-                        <Link to="/cart" className="action-item cart">
-                            <span className="action-icon shopping-cart">🛒</span>
-                            <div className="action-info">
-                                <span className="label">Giỏ hàng</span>
-                                <span className="value-cart">
-                                    ({count}) sản phẩm
-                                </span>
-                            </div>
-                        </Link>
-                    </div>
-                </div>
-            </header>
+            <TopBar />
+            <Header />
+            <Navbar />
 
             <main className="container pd-main">
                 {/* Thanh điều hướng Breadcrumb */}
                 <nav className="pd-breadcrumb" aria-label="Đường dẫn">
-                    <Link to="/products">Trang chủ</Link>
+                    <Link to="/">Trang chủ</Link>
                     <span>›</span>
                     <Link to={`/products?category=${product.category}`}>
                         {categoryNames[product.category] || "Sản phẩm"}
