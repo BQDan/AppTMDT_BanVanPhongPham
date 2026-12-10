@@ -4,6 +4,7 @@ import { ORDER_STATUS, PAYMENTS } from '../lib/constants';
 import { formatVND } from '../lib/format';
 import '../css/cart.css';
 import '../css/account.css';
+import { Link } from "react-router-dom";
 
 export default function Orders()
 {
@@ -54,9 +55,13 @@ export default function Orders()
                         <strong>{formatVND(o.total)}</strong>
                     </footer>
                     {o.status === 'pending' && (
-                        <button type='button' className='btn-cancel-order'
-                            onClick={() => {if(window.confirm('Huỷ đơn hàng này?')) cancelOrder(o.id); }}>
-                            Huỷ đơn
+                        <button
+                            type="button"
+                            className="btn-cancel-order"
+                            disabled={cancellingId === o.id}
+                            onClick={() => handleCancel(o.id)}
+                        >
+                            {cancellingId === o.id ? "Đang cập nhật..." : "Huỷ đơn"}
                         </button>
                     )}
                 </article>
