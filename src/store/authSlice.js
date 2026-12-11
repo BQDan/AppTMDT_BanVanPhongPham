@@ -19,11 +19,18 @@ const authSlice = createSlice({
     reducers: {
         userAdded(state, {payload}) {state.users.push(payload); },
         loggedIn(state, {payload: id}) {state.currentId = id; },
-        loggedOut(state) {state.currentId = null; }
+        loggedOut(state) {state.currentId = null; },
+        shippingInfoUpdated(state, { payload }) {
+            const user = state.users.find((item) => item.id === payload.userId);
+            if (user) {
+                user.address = payload.address;
+                user.city = payload.city;
+            }
+        }
     },
 });
 
-export const { userAdded, loggedIn, loggedOut } = authSlice.actions;
+export const { userAdded, loggedIn, loggedOut, shippingInfoUpdated } = authSlice.actions;
 export default authSlice.reducer;
 
 export const selectCurrentUser = (s) => 
@@ -52,6 +59,8 @@ export const registerUser = (form) => (dispatch, getState) => {
         name,
         email,
         phone: cleanText(form.phone, 15).split(' ').join(''),
+        address: '',
+        city: '',
         password,
         role: ROLES.CUSTOMER,
         createdAt: Date.now()

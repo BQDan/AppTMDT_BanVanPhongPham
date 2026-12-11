@@ -8,6 +8,10 @@ export function useOrders()
 {
     const dispatch = useDispatch();
     const all = useSelector((s) => s.orders.all);
+    const placementStatus = useSelector((s) => s.orders.placingStatus);
+    const placementError = useSelector((s) => s.orders.placingError);
+    const cancellingIds = useSelector((s) => s.orders.cancellingIds);
+    const cancelError = useSelector((s) => s.orders.cancelError);
     const user = useSelector(selectCurrentUser);
 
     const orders = useMemo(() => {
@@ -24,8 +28,12 @@ export function useOrders()
     return useMemo(() => ({
         orders,
         lastShipping,
+        placementStatus,
+        placementError,
+        cancellingIds,
+        cancelError,
         getOrder: (id) => orders.find((od) => od.id === id) || null,
-        placeOrder: (info) => dispatch(OD.placeOrder(info)),
-        cancelOrder: (id) => dispatch(OD.cancelOrder(id)),
-    }), [orders, lastShipping, dispatch]);
+        placeOrder: (info) => dispatch(OD.placeOrder(info)).unwrap(),
+        cancelOrder: (id) => dispatch(OD.cancelOrder(id)).unwrap(),
+    }), [orders, lastShipping, placementStatus, placementError, cancellingIds, cancelError, dispatch]);
 }

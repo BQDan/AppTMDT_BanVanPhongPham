@@ -22,3 +22,17 @@ export async function fetchProducts() {
 
     return products.map(normalizeProduct);
 }
+
+export async function updateProductStock(id, stock) {
+    const response = await fetch(`${PRODUCTS_API}/${encodeURIComponent(id)}`, {
+        method: "PATCH",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ stock }),
+    });
+
+    if (!response.ok) {
+        throw new Error(`Không thể cập nhật tồn kho sản phẩm ${id} (HTTP ${response.status}).`);
+    }
+
+    return normalizeProduct(await response.json());
+}

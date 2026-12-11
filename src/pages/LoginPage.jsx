@@ -82,11 +82,6 @@ function LoginPage() {
 
 
                     <div className="auth-options">
-                        <label className="remember">
-                            <input type="checkbox" />
-                            Ghi nhớ đăng nhập
-                        </label>
-
                         <a href="#forgot-password">Quên mật khẩu?</a>
                     </div>
 

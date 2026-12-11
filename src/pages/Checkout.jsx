@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 
@@ -14,7 +14,7 @@ import { loadProducts } from "../store/productsSlice";
 export default function Checkout() {
     const { user } = useAuth();
     const { lines, subtotal } = useCart();
-    const { placeOrder, lastShipping } = useOrders();
+    const { placeOrder, lastShipping, placementError } = useOrders();
     const navigate = useNavigate();
     const dispatch = useDispatch();
     const { status: productsStatus, error: productsError } = useSelector((state) => state.products);
@@ -23,13 +23,14 @@ export default function Checkout() {
         fullName: user?.name || "",
         phone: user?.phone || lastShipping?.phone || "",
         email: user?.email || "",
-        address: lastShipping?.address || "",
-        city: lastShipping?.city || "",
+        address: user?.address || lastShipping?.address || "",
+        city: user?.city || lastShipping?.city || "",
         note: "",
         payment: "cod",
     });
     const [errors, setErrors] = useState({});
     const [submitting, setSubmitting] = useState(false);
+    const submitLock = useRef(false);
     // vì sau khi đặt xong thì giỏ sẽ bị xoá
     // ngăn tự chuyển trang về cart trước khi qua order-done
     const [placed, setPlaced] = useState(false);
@@ -69,25 +70,27 @@ export default function Checkout() {
         }));
     };
 
-    const onSubmit = (event) => {
+    const onSubmit = async (event) => {
         event.preventDefault();
-        if(submitting || placed) return;
+        if (submitLock.current || submitting || placed) return;
+        submitLock.current = true;
         setSubmitting(true);
 
-        const response = placeOrder(form);
-
-        if (!response.ok) {
+        try {
+            const order = await placeOrder(form);
+            setPlaced(true);
+            navigate(`/order-done/${order.id}`, { replace: true });
+        } catch (failure) {
             setSubmitting(false);
-            setErrors(response.errors);
+            setErrors(failure && typeof failure === "object" ? failure : { _: String(failure) });
             requestAnimationFrame(() => 
                 document.querySelector('.alert-error, .field-error')
                     ?.scrollIntoView({ block: 'center', behavior:'smooth' })
             );
-            return;
+        } finally {
+            submitLock.current = false;
+            setSubmitting(false);
         }
-
-        setPlaced(true);
-        navigate(`/order-done/${response.order.id}`, { replace: true });
     };
 
     const showError = (field) =>
@@ -99,9 +102,9 @@ export default function Checkout() {
 
     return (
         <section className="cart-page">
-            {errors._ && (
+            {(errors._ || placementError) && (
                 <div className="alert alert-error" role="alert">
-                    {errors._}
+                    {errors._ || placementError}
                 </div>
             )}
 

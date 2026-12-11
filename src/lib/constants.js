@@ -4,7 +4,7 @@ export const FREE_SHIP_FROM = 150000;
 export const SHIP_FEE = 15000;
 export const PAYMENTS = {
     cod: 'Thanh toán khi nhận hàng (COD)',
-    bank: 'Thanh toán online'
+    bank: 'Chuyển khoản ngân hàng (thủ công)'
 };
 export const ORDER_STATUS = {
     pending: 'Chờ xác nhận',

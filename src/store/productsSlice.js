@@ -11,14 +11,20 @@ export const loadProducts = createAsyncThunk(
         }
     },
     {
-        condition: (_, { getState }) => !["loading", "succeeded"].includes(getState().products.status),
+        condition: (options, { getState }) =>
+            options?.force || !["loading", "succeeded"].includes(getState().products.status),
     },
 );
 
 const productsSlice = createSlice({
     name: "products",
     initialState: { items: [], status: "idle", error: null },
-    reducers: {},
+    reducers: {
+        productStockUpdated(state, { payload }) {
+            const product = state.items.find((item) => item.id === payload.id);
+            if (product) product.stock = payload.stock;
+        },
+    },
     extraReducers: (builder) => {
         builder
             .addCase(loadProducts.pending, (state) => {
@@ -37,4 +43,5 @@ const productsSlice = createSlice({
     },
 });
 
+export const { productStockUpdated } = productsSlice.actions;
 export default productsSlice.reducer;

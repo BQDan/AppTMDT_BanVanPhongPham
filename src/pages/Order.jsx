@@ -7,7 +7,7 @@ import '../css/account.css';
 
 export default function Orders()
 {
-    const {orders, cancelOrder} = useOrders();
+    const {orders, cancelOrder, cancellingIds, cancelError} = useOrders();
     if(!orders.length)
     {
         return (
@@ -20,6 +20,7 @@ export default function Orders()
     return (
         <section className='cart-page'>
             <h1>Đơn hàng của tôi</h1>
+            {cancelError && <div className='alert alert-error' role='alert'>{cancelError}</div>}
             {orders.map((o) =>(
                 <article className='order-card' key={o.id}>
                     <header>
@@ -40,8 +41,9 @@ export default function Orders()
                     </footer>
                     {o.status === 'pending' && (
                         <button type='button' className='btn-cancel-order'
-                            onClick={() => {if(window.confirm('Huỷ đơn hàng này?')) cancelOrder(o.id); }}>
-                            Huỷ đơn
+                            disabled={cancellingIds.includes(o.id)}
+                            onClick={() => {if(window.confirm('Huỷ đơn hàng này?')) cancelOrder(o.id).catch(() => {}); }}>
+                            {cancellingIds.includes(o.id) ? 'Đang huỷ...' : 'Huỷ đơn'}
                         </button>
                     )}
                 </article>

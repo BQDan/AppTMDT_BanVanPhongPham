@@ -428,6 +428,11 @@
     border-color: #c81e2a;
 }
 
+.btn-cancel-order:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
 .cart-empty .row-gap {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
