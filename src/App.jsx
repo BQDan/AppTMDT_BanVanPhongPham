@@ -1,10 +1,6 @@
 import { useEffect } from "react";
 import { useDispatch } from "react-redux";
 import { Routes, Route, Link, useNavigate } from "react-router-dom";
-import TopBar from "./components/layout/TopBar";
-import Header from "./components/layout/Header";
-import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/Footer";
 import MainLayout from "./components/layout/MainLayout.jsx";
 
 import HomePage from "./pages/Home.jsx";
@@ -38,18 +34,16 @@ function AccountAwareProducts() {
                     : "catalog-session"
             }
         >
-            <TopBar />
-            <Header />
-            <Navbar />
-
             {isAuthenticated && user && (
                 <div className="catalog-account-bar" role="status">
                     <span>
                         Đang đăng nhập: <strong>{user.name}</strong> (
                         {user.email})
                     </span>
+
                     <div>
                         <Link to="/account/orders">Đơn hàng của tôi</Link>
+
                         <button
                             type="button"
                             onClick={() => {
@@ -64,7 +58,6 @@ function AccountAwareProducts() {
             )}
 
             <Products />
-            <Footer />
         </div>
     );
 }
